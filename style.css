@@ -1,0 +1,75 @@
+/* ----------------------- */
+/* General Reset & Body */
+/* ----------------------- */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+  font-family: Arial, sans-serif;
+}
+
+/* ----------------------- */
+/* Hero & Form Sections */
+/* ----------------------- */
+.hero, .form-section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  background: url('https://www.makatimed.net.ph/wp-content/uploads/2021/01/1000-67.jpg') no-repeat center center/cover;
+  overflow: hidden;
+}
+
+/* Remove overlay */
+.hero::before,
+.form-section::before {
+  content: none;
+}
+
+/* Container content */
+.hero .container,
+.form-section .container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+/* ----------------------- */
+/* Transparent Card Form */
+/* ----------------------- */
+.card {
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2); /* subtle shadow */
+  background-color: rgba(255, 255, 255, 0.3); /* transparent form */
+  backdrop-filter: blur(5px);
+}
+
+/* Form inputs & buttons */
+.form-control {
+  border-radius: 8px;
+}
+
+.btn-danger {
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* ----------------------- */
+/* Responsive Tweaks */
+/* ----------------------- */
+@media (max-width: 768px) {
+  .hero h1,
+  .hero p {
+    font-size: 1.8rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+}
+
